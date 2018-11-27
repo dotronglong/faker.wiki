@@ -2,8 +2,8 @@ Welcome to the faker wiki!
 
 ## User Guide
 
-* Getting Started
-* CLI command
+* [Getting Started](/dotronglong/faker/wiki/Getting-Started)
+* [CLI command](/dotronglong/faker/wiki/CLI-Command)
 
 ## Developer Guide
 
