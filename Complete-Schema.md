@@ -38,15 +38,17 @@ Below is complete schema for faker
 ### Properties
 
 * `config`:
-  * `delay`: delays response for a number of milliseconds (good to test behaviors in slow connection)
+  * `delay`: (*optional*) delays response for a number of milliseconds (good to test behaviors in slow connection)
 * `request`: configures request's specification
-  * `scheme`: matches request's url scheme, such as `https`, `http`, `ftp`
-  * `host`: matches the host of url
-  * `port`: an integer represents for port of request
+  * `scheme`: (*optional*) matches request's url scheme, such as `https`, `http`, `ftp`
+  * `host`: (*optional*) matches the host of url
+  * `port`: (*optional*) an integer represents for port of request
   * `path`: request's path, includes request's query
   * `method`: request's method, e.g, `GET`, `POST`, this field is *case-insensitive*
-  * `headers`: request must contain all of headers specified
+  * `headers`: (*optional*) request must contain all of headers specified
 * `response`: configure response to be returned
-  * `code`: response's code, for example, *200*, *500*
-  * `headers`: response's headers
+  * `code`: (*optional*) response's code, for example, *200*, *500*
+  * `headers`: (*optional*) response's headers
   * `body`: response's body
+
+Last but not least, if `faker` could not find appropriate schema, a `404` response will be returned.
