@@ -4,6 +4,7 @@ Welcome to the faker wiki!
 
 * [Getting Started](/dotronglong/faker/wiki/Getting-Started)
 * [CLI command](/dotronglong/faker/wiki/CLI-Command)
+* [Complete Schema](/dotronglong/faker/wiki/Complete-Schema)
 
 ## Developer Guide
 
