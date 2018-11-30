@@ -1,0 +1,52 @@
+Below is complete schema for faker
+
+```json
+{
+  "config": {
+    "delay": 500
+  },
+  "request": {
+    "scheme": "http",
+    "host": "localhost",
+    "port": 3030,
+    "method": "get",
+    "path": "/some-urls",
+    "headers": {
+      "content-type": "application/json"
+    }
+  },
+  "response": {
+    "code": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "trace-id": "some-trace-id"
+    },
+    "body": [
+      {
+        "id": 1,
+        "name": "John"
+      },
+      {
+        "id": 2,
+        "name": "Marry"
+      }
+    ]
+  }
+}
+```
+
+### Properties
+
+* `config`:
+  * `delay`: delays response for a number of milliseconds (good to test behaviors in slow connection)
+* `request`: configures request's specification
+  * `scheme`: matches request's url scheme, such as `https`, `http`, `ftp`
+  * `host`: matches the host of url
+  * `port`: an integer represents for port of request
+  * `path`: request's path, includes request's query
+  * `method`: request's method, e.g, `GET`, `POST`, this field is *case-insensitive*
+  * `headers`: request must contain all of headers specified
+* `response`: configure response to be returned
+  * `code`: response's code, for example, *200*, *500*
+  * `headers`: response's headers
+  * `body`: response's body
