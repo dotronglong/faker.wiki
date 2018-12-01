@@ -1,7 +1,7 @@
 The command which uses to start `faker` has below format
 
 ```bash
-sh -c "$(curl -sSL https://raw.githubusercontent.com/dotronglong/faker/master/faker.sh)" -s [arguments]
+sh -c "$(curl -sSL https://era.li/pS4p76)" -s [arguments]
 ```
 
 The arguments could be seen as following
