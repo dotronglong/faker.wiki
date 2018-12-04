@@ -24,7 +24,7 @@ mkdir mocks
 * Run below command to start fake API server
 
 ```bash
-sh -c "$(curl -sSL https://era.li/pS4p76)" -s --source /path/to/your/mocks/folder
+sh -c "$(curl -sSL https://era.li/pS4p76)" -s --source ./mocks
 ```
 
 * Then a server will be started on default port `3030`
