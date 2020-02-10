@@ -2,8 +2,9 @@ Below is complete schema for faker
 
 ```json
 {
-  "config": {
-    "delay": 500
+  "plugins": {
+    "delay": 500,
+    "cors": true
   },
   "request": {
     "scheme": "http",
@@ -16,7 +17,7 @@ Below is complete schema for faker
     }
   },
   "response": {
-    "code": 200,
+    "statusCode": 200,
     "headers": {
       "content-type": "application/json; charset=utf-8",
       "trace-id": "some-trace-id"
@@ -37,8 +38,9 @@ Below is complete schema for faker
 
 ### Properties
 
-* `config`:
-  * `delay`: (*optional*) delays response for a number of milliseconds (good to test behaviors in slow connection)
+* `plugins`:
+  * `delay`: (*optional*) delays response for a number of milliseconds (good to test behaviours in slow connection)
+  * `cors`: (*optional*) add CORS response's headers
 * `request`: configures request's specification
   * `scheme`: (*optional*) matches request's url scheme, such as `https`, `http`, `ftp`
   * `host`: (*optional*) matches the host of url
