@@ -1,13 +1,20 @@
 * Create a `mocks` folder
 
+## Installation
+
 ```bash
-mkdir mocks
+bash -c "$(curl -sSL https://raw.githubusercontent.com/dotronglong/faker/master/install.sh)"
 ```
 
-* Create a mock file, for example, `users.json` and put it under `mocks` folder
+## Getting Started
+
+Create a folder `mocks` and put below content to file `mocks/users.json`
 
 ```json
 {
+  "plugins": {
+    "cors": true
+  },
   "request": {
     "method": "GET",
     "path": "/v1/users"
@@ -21,39 +28,10 @@ mkdir mocks
 }
 ```
 
-* Run below command to start fake API server
+Next, run this command to start faker
 
 ```bash
-sh -c "$(curl -sSL https://era.li/pS4p76)" -s --source ./mocks
-```
-
-* Then a server will be started on default port `3030`
-
-```text
-  .   ____          _            __ _ _
- /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
-( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
- \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
-  '  |____| .__|_| |_|_| |_\__, | / / / /
- =========|_|==============|___/=/_/_/_/
- :: Spring Boot ::        (v2.1.0.RELEASE)
-
-2018-11-27 21:21:08.679  INFO 86894 --- [           main] com.dotronglong.faker.FakerApplication   : Starting FakerApplication v1.1.0 on with PID 86894 (faker.jar started by long.dotrong in )
-2018-11-27 21:21:08.683  INFO 86894 --- [           main] com.dotronglong.faker.FakerApplication   : No active profile set, falling back to default profiles: default
-2018-11-27 21:21:09.934  INFO 86894 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3030 (http)
-2018-11-27 21:21:09.962  INFO 86894 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2018-11-27 21:21:09.963  INFO 86894 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet Engine: Apache Tomcat/9.0.12
-2018-11-27 21:21:10.102  INFO 86894 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2018-11-27 21:21:10.102  INFO 86894 --- [           main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1350 ms
-2018-11-27 21:21:10.137  INFO 86894 --- [           main] o.s.b.w.servlet.ServletRegistrationBean  : Servlet dispatcherServlet mapped to [/]
-2018-11-27 21:21:10.141  INFO 86894 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'characterEncodingFilter' to: [/*]
-2018-11-27 21:21:10.141  INFO 86894 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'hiddenHttpMethodFilter' to: [/*]
-2018-11-27 21:21:10.141  INFO 86894 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'formContentFilter' to: [/*]
-2018-11-27 21:21:10.141  INFO 86894 --- [           main] o.s.b.w.servlet.FilterRegistrationBean   : Mapping filter: 'requestContextFilter' to: [/*]
-2018-11-27 21:21:10.320  INFO 86894 --- [           main] c.dotronglong.faker.service.JsonRouter   : Parsed file users.json
-2018-11-27 21:21:10.505  INFO 86894 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
-2018-11-27 21:21:10.848  INFO 86894 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3030 (http) with context path ''
-2018-11-27 21:21:10.853  INFO 86894 --- [           main] com.dotronglong.faker.FakerApplication   : Started FakerApplication in 2.736 seconds (JVM running for 3.262)
+faker -s ./mocks
 ```
 
 * It's done. You can test your API right away.
