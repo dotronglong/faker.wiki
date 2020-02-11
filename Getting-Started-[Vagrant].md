@@ -5,7 +5,7 @@ Vagrant.configure("2") do |config|
   config.vm.box = "dotronglong/faker"
 
   # uncomment this to use specific version
-  # config.vm.box_version = "1.1.3" 
+  # config.vm.box_version = "2.0.3" 
 
   # uncomment this to use private network
   # config.vm.network "private_network", ip: "192.168.33.15"
