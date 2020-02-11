@@ -11,10 +11,10 @@ Welcome to the faker wiki!
 
 * Prerequisites
   * JDK `8` or above
-  * Maven `3.5.2` or above
+  * Gradle `6.1.1` or above
 
 * Run tests
 
 ```bash
-mvn clean test
+./gradlew test
 ```
