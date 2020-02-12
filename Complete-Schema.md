@@ -3,8 +3,7 @@ Below is complete schema for faker
 ```json
 {
   "plugins": {
-    "delay": 500,
-    "cors": true
+    "delay": 500
   },
   "request": {
     "scheme": "http",
