@@ -38,3 +38,26 @@ Random is a plugin to generate random data
   }
 }
 ```
+
+## Timestamp
+
+This is a plugin to reflect current timestamp
+
+```json
+{
+  "plugins": {
+    "timestamp": true
+  },
+  "request": { /* */ },
+  "response": {
+    "body": [
+      {
+        "id": 1
+        "name": "John Doe",
+        "created_at": "#timestamp#",
+        "updated_at": "#timestamp#"
+      }
+    ]
+  }
+}
+```
