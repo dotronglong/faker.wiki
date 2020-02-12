@@ -10,18 +10,6 @@ Allow to delay in sending response to client (in milliseconds)
 }
 ```
 
-## CORS
-
-Send CORS headers along with response
-
-```json
-{
-  "plugins": {
-    "cors": true
-  }
-}
-```
-
 ## Random
 
 Random is a plugin to generate random data
