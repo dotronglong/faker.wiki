@@ -2,9 +2,12 @@ Below is complete schema for faker
 
 ```json
 {
-  "plugins": {
-    "delay": 500
-  },
+  "plugins": [
+    {
+      "name": "delay",
+      "args": {"duration": 500}
+    }
+  ],
   "request": {
     "scheme": "http",
     "host": "localhost",
@@ -39,7 +42,6 @@ Below is complete schema for faker
 
 * `plugins`:
   * `delay`: (*optional*) delays response for a number of milliseconds (good to test behaviours in slow connection)
-  * `cors`: (*optional*) add CORS response's headers
 * `request`: configures request's specification
   * `scheme`: (*optional*) matches request's url scheme, such as `https`, `http`, `ftp`
   * `host`: (*optional*) matches the host of url
