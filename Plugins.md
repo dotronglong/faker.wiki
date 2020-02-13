@@ -27,7 +27,7 @@ Random is a plugin to generate random data
     "body": [
       {
         "id": "#random:int:min=1000&max=9999#",
-        "name": "#random:name:male=true#",
+        "name": "#random:word:count=5#",
         "age": "#random:int:min=10&max=100#",
         "email": "#random:email#"
       },
