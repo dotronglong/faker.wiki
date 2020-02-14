@@ -1,5 +1,7 @@
 ## Installation
 
+If you don't have java installed. You will need to download and install [here](https://www.java.com/en/download)
+
 ```bash
 bash -c "$(curl -sSL https://raw.githubusercontent.com/dotronglong/faker/master/install.sh)"
 ```
