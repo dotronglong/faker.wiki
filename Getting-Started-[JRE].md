@@ -28,7 +28,7 @@ Create a folder `mocks` and put below content to file `mocks/users.json`
 Next, run this command to start faker
 
 ```bash
-faker -s ./mocks
+fakerio -s ./mocks
 ```
 
 * It's done. You can test your API right away.
