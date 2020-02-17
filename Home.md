@@ -3,7 +3,6 @@ Welcome to the faker wiki!
 ## User Guide
 
 * [Prerequisite](/dotronglong/faker/wiki/Prerequisite)
-* [Getting Started](/dotronglong/faker/wiki/Getting-Started)
 * [Complete Schema](/dotronglong/faker/wiki/Complete-Schema)
 * [CLI command](/dotronglong/faker/wiki/CLI-Command)
 * [Available Plugins](/dotronglong/faker/wiki/Plugins)
