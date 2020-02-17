@@ -1,4 +1,4 @@
-[Vagrant](/dotronglong/faker/wiki/Getting-Started-%5BVagrant%5D) and [Docker](/dotronglong/faker/wiki/Getting-Started-%5BDocker%5D) approaches are recommended in this case. However, in case you don't want to use them, you can follow other approach here
+[NodeJS](/dotronglong/faker/wiki/Getting-Started-%5BNodeJS%5D), [Vagrant](/dotronglong/faker/wiki/Getting-Started-%5BVagrant%5D) and [Docker](/dotronglong/faker/wiki/Getting-Started-%5BDocker%5D) approaches are recommended in this case. However, in case you don't want to use them, you can follow other approach here
 
 ***
 
