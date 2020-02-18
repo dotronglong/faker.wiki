@@ -8,6 +8,12 @@
 npm install -g fakerio
 ```
 
+See help
+
+```bash
+fakerio --help
+```
+
 ## Getting Started
 
 Follow the guide [here](https://github.com/dotronglong/faker/wiki/Getting-Started-%5BJRE%5D#getting-started)
