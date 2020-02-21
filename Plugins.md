@@ -129,3 +129,42 @@ This is a plugin to create a list of items. This plugin can be used with other p
   }
 }
 ```
+
+## Command
+
+This plugin allows to run external script and direct output to a field in response. For example, we can create a node.js script simply generates api signature and put the result in response's header
+
+**Arguments**
+
+- `cmd`: an array as command string
+- `dir`: working directory
+- `prop`: body's properties or header key
+- `section`: target section (`header` or `body`)
+- `timeout`: define maximum execution time for command (in milliseconds)
+- `cache`: cache the result, it prevents faker from running command in certain time, so as to improve speed
+- `ttl`: cache's time-to-live (in milliseconds)
+
+```json
+{
+  "plugins": [
+    {
+      "name": "command",
+      "args": {
+        "cmd": ["java", "Sample"],
+        "dir": "./mocks",
+        "prop": "api-key",
+        "section": "header",
+        "cache": true,
+        "ttl": 60000
+      }
+    }
+  ],
+  "request": {
+    "method": "GET",
+    "path": "/command?header"
+  },
+  "response": {
+    "body": []
+  }
+}
+```
