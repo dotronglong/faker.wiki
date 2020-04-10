@@ -14,6 +14,26 @@ See help
 fakerio --help
 ```
 
+```bash
+usage: fakerio [-options] [args...]
+  -v | --version    specify faker version. Default is current
+  -s | --source     path to source folder
+  -p | --port       specify port
+  -w | --watch      enable source watching
+  -h | --help       show usage
+  version           show current faker version
+  install           install a specific version
+  upgrade           upgrade to latest version
+
+
+Example:
+       fakerio -s ./mocks -p 3030
+       fakerio -s ./mocks --watch
+       fakerio install -v 2.1.2
+       fakerio upgrade
+       fakerio version
+```
+
 ## Getting Started
 
 Follow the guide [here](https://github.com/dotronglong/faker/wiki/Getting-Started-%5BJRE%5D#getting-started)
