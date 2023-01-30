@@ -36,7 +36,8 @@ Random is a plugin to generate random data
         "id": "#random:int:min=1000&max=9999#",
         "name": "#random:name:female=true#",
         "age": "#random:int:min=10&max=100#",
-        "email": "#random:email#"
+        "email": "#random:email#",
+        "uuid": "#random:uuid#"
       }
     ]
   }
