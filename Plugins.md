@@ -170,3 +170,37 @@ This plugin allows to run external script and direct output to a field in respon
   }
 }
 ```
+
+## Request
+
+Request is a plugin to use request properties in response
+
+- `headers:*header name*`: get any header from request
+- `url`: get full request url with query params
+- `path`: get only request path
+- `query:*query param name*`: get any query param from request url
+
+If the parameter is not found, the value will be used as is, without replacement.
+
+```json
+{
+  "plugins": [
+    { "name": "request" }
+  ],
+  "request": {
+    "method": "GET",
+    "path": "/request/path?userName=John&kebab-case=value"
+  },
+  "response": {
+    "body": {
+      "accept": "#request:headers:accept#", // will by replaced by "application/json"
+      "undefined-header": "#request:headers:undefined-header#", // will remain as is, because the header named "undefined-header" does not exist
+      "url": "#request:url#", // will by replaced by "http://localhost:3000/request/path?name=John&one-two=value"
+      "path": "#request:path#", // will by replaced by "/request/path"
+      "userName": "#request:query:userName#", // will by replaced by "John"
+      "kebab-case": "#request:query:kebab-case#", // will by replaced by "value"
+      "undefined-query-param": "#request:query:undefined-query-param#" // will remain as it is, because the parameter named "undefined-query-param" does not exist
+    }
+  }
+}
+```
