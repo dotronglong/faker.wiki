@@ -195,7 +195,7 @@ If the parameter is not found, the value will be used as is, without replacement
     "body": {
       "accept": "#request:headers:accept#", // will by replaced by "application/json"
       "undefined-header": "#request:headers:undefined-header#", // will remain as is, because the header named "undefined-header" does not exist
-      "url": "#request:url#", // will by replaced by "http://localhost:3000/request/path?name=John&one-two=value"
+      "url": "#request:url#", // will by replaced by "http://localhost:3000/request/path?userName=John&kebab-case=value"
       "path": "#request:path#", // will by replaced by "/request/path"
       "userName": "#request:query:userName#", // will by replaced by "John"
       "kebab-case": "#request:query:kebab-case#", // will by replaced by "value"
