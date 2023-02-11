@@ -17,7 +17,7 @@ Allow to delay in sending response to client (in milliseconds)
 
 Random is a plugin to generate random data
 
-```json
+```json5
 {
   "plugins": [
     {"name": "random"}
@@ -48,7 +48,7 @@ Random is a plugin to generate random data
 
 This is a plugin to reflect current timestamp
 
-```json
+```json5
 {
   "plugins": [
     {
@@ -182,7 +182,7 @@ Request is a plugin to use request properties in response
 
 If the parameter is not found, the value will be used as is, without replacement.
 
-```json
+```json5
 {
   "plugins": [
     { "name": "request" }
