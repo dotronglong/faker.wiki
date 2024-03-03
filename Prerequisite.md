@@ -1,9 +1,9 @@
 ## MacOS Users
-* java `>= 1.8`
+* java `>= 17`
 
 ## Windows Users
 * Git Bash Shell
-* java `>= 1.8`
+* java `>= 17`
 
 ## Docker Users
 
