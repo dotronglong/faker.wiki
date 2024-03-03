@@ -10,8 +10,8 @@ Welcome to the faker wiki!
 ## Developer Guide
 
 * Prerequisites
-  * JDK `8` or above
-  * Gradle `6.1.1` or above
+  * JDK `17` or above
+  * Gradle `7.3` or above
 
 * Run tests
 
